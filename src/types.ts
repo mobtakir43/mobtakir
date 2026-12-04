@@ -1,0 +1,4 @@
+export type Lesson = { id: string; module_id: string; title: string; objectives: string[]; content: string; examples: string; practical_activity: string; review_questions: string[]; resources: string[]; estimated_minutes: number; level: string; position: number };
+export type LearningModule = { id: string; track_id: string; title: string; position: number; lessons: Lesson[] };
+export type LearningTrack = { id: string; slug: string; title: string; description: string; icon: string; color: string; level: string; prerequisites: string; goals: string[]; estimated_minutes: number; project_title: string | null; status: string; modules: LearningModule[] };
+export type LessonProgress = { lesson_id: string; completed: boolean; score: number | null; completed_at: string | null; last_opened_at: string };

@@ -1,0 +1,10 @@
+{
+	"appId": "dz.mila.mobtakir",
+	"appName": "مُبْتَكِر",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"android": {
+		"backgroundColor": "#07111e",
+		"allowMixedContent": false
+	}
+}
